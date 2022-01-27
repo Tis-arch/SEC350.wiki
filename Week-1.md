@@ -1,11 +1,11 @@
-### Vyos Config
+## Vyos Config
 First step is to enter the configuration mode. If you don't, Vyos won't know what you're trying to do. Enter it using config or configure.
 On Vyos, you will need to commit and save everything. Get into the habit of doing it often with commit and save commands.
 Starting with something simple, set the hostname for Vyos using set system host-name ____
 Vyos may be weird with its interfaces by default. Make sure to look for anything you don't want, and try something like this: 
 delete interfaces ethernet (interface) address (other content like dhcp)
 
-##Quickfire stuff I used for setting up. All in Config Mode.
+### Quickfire stuff I used for setting up. All in Config Mode.
 Want to rename an interface?
 set interfaces ethernet (interface) description SEC350-WAN
 Want to set IP addresses for your interfaces?
@@ -14,12 +14,12 @@ Use this to set the next hop!
 set protocols static route 0.0.0.0/0 next-hop (next hop)
 Set DNS here!
 set system name-server (DNS IP)
-# The following is for NAT config specifically
+### The following is for NAT config specifically
 set nat source rule (rule number) description _____ 
 set nat source rule (rule number) outbound-interface (interface) 
 set nat source rule (rule number) source address (source address) 
 set nat source rule (rule number) translation address masquerade 
-# The following is for DNS forwarding specifically
+### The following is for DNS forwarding specifically
 set dns service dns forwarding listen-address (gateway address)
 set dns service dns forwarding allow-from (net address) 
 set service dns forwarding system (to enable forwarding)
