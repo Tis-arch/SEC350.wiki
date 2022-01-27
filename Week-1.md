@@ -24,7 +24,7 @@ set dns service dns forwarding listen-address (gateway address)
 set dns service dns forwarding allow-from (net address) 
 set service dns forwarding system (to enable forwarding)
 
-### System Log Configuration (for log machines) (that log)
+## System Log Configuration (for log machines) (that log)
 CentOS 7 machines have the rsyslog service naturally, so no install stuff necessary.
 With firewall-cmd --permanent --add-port=, we can add the ports for log data to come in from our web server, permanently (until we want to remove it) (for some sick reason).
 Meanwhile, we have to edit /etc/rsyslog.conf, so we can actually receive the data. You'll find these lines commented out, remove those so they're put into action.
