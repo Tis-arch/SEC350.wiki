@@ -10,11 +10,11 @@ Meanwhile we can use set system login user (user) authentication public-keys (id
 Also with set service ssh disable-password-authentication we can disable password requirements for trusted users/devices.
 
 # Logging Authpriv Messages
-To log this type of message, add the following line:
+To log this type of message in /etc/rsyslog.d, add the following line:
 authpriv.* @(syslog server ip)
 
 # Wheat From the Chaff: Reducing Fluff Logs
-What you want to cut out will vary, but the following code put into /etc/rsyslog.d is a good start.
+What you want to cut out will vary, but the following code put into the log server is a good start.
 module(load="imudp")
 input(type="imudp" port="514" ruleset="RemoteDevice")
 template(name="DynFile" type="string"
