@@ -1,19 +1,19 @@
-#How to change a Vyos Password
+# How to change a Vyos Password
 In configure mode:
 set system login user vyos authentication plaintext-password (password)
 Remember to commit and save!
 
-#SSH
+# SSH
 Firstly, set ssh to the proper port on Vyos. Capability is already installed, so type this:
 set service ssh port 22
 Meanwhile we can use set system login user (user) authentication public-keys (id) key (key) on vyos. Depending on how you generate it, it may be best to use ssh keygen on another device and give one to your vyos firewall, but that's less secure overall if it gets penetrated.
 Also with set service ssh disable-password-authentication we can disable password requirements for trusted users/devices.
 
-#Logging Authpriv Messages
+# Logging Authpriv Messages
 To log this type of message, add the following line:
 authpriv.* @(syslog server ip)
 
-#Wheat From the Chaff: Reducing Fluff Logs
+# Wheat From the Chaff: Reducing Fluff Logs
 What you want to cut out will vary, but the following code put into /etc/rsyslog.d is a good start.
 module(load="imudp")
 input(type="imudp" port="514" ruleset="RemoteDevice")
