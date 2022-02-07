@@ -9,13 +9,13 @@ Elasticsearch (to store logs)
 
 Graylog (manages the prior two)
 
-## Java
+### Java
 
 We don't need to install a repo for this one, we can simply run:
 
 sudo yum install java-11-openjdk-headless.x86_64
 
-## MongoDB
+### MongoDB
 
 Mongo, however, does need a repo to be set up. Thankfully it's the only one necessary for CentOS. We need to create a .repo file, specifically in /etc/yum.repos.d/mongodb-org.repo. You can snag the following for your code:
 
