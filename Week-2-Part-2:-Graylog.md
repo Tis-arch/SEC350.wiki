@@ -59,7 +59,7 @@ sudo systemctl enable mongod
 
 sudo systemctl start mongod
 
-## Elasticsearch
+### Elasticsearch
 
 We will need to edit this, however. In /etc/elasticsearch, add the following line:
 
@@ -71,7 +71,7 @@ If things still don't work, check with journalctl -xe.
 
 Do a daemon-reload and enable and start elasticsearch.
 
-## Graylog
+### Graylog
 
 We need a 64 character password, first and foremost. Install Epel and pwgen to easily create one with pwgen -s 64. Generate that and run this:
 
