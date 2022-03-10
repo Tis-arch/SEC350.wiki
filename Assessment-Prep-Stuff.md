@@ -1,13 +1,22 @@
 ## Hintz
 You do not need to work serially through this assessment, it is the end result that matters. If you are waiting for a reboot on traveler, then start configuring your other servers.
+
 Get all communications working BEFORE creating zones and locking down the firewalls.  It's terribly difficult to debug both services and network firewalls at the same time.
+
 Make sure to link your firewalls to the appropriate From and To zones.
+
 Make sure you have the correct netmask on all Linux systems.
+
 --permanent flag on centos firewall configurations, reload after change.
+
 Restart any service if you touch a configuration file (network, nginx, rsyslog, etc…).
+
 Make sure you include the appropriate vsphere label on all deliverables where your name is not obvious in the console.
+
 Check every VM's network settings to make sure they are on the correct segment.
+
 Don't forget to look at /var/log/messages to debug firewall issues.
+
 Do not try to use the default gateway address 10.0.17.2 as your WAN interface IP address as this will cause problems for other students and might be embarrassing.
 
 ## Netplan and other stuff on both nginx/ubuntu servers.
@@ -50,7 +59,7 @@ IN WKS01 AFTER SWITCHING TO "Obtain _ automatically":
 ipconfig /release
 ipconfig /renew
 ipconfig /all
-``
+```
 ## Firewall Commandz
 
 ## Web Server Commandz
