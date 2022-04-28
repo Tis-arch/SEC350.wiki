@@ -15,6 +15,7 @@ authpriv.* @(syslog server ip)
 
 # Wheat From the Chaff: Reducing Fluff Logs
 What you want to cut out will vary, but the following code put into the log server is a good start.
+```
 module(load="imudp")
 input(type="imudp" port="514" ruleset="RemoteDevice")
 template(name="DynFile" type="string"
@@ -23,5 +24,6 @@ template(name="DynFile" type="string"
 ruleset(name="RemoteDevice"){
 	     action(type="omfile" dynaFile="DynFile")
 }
+```
 With this setup, you can dissect the code to filter out what you want.
 Any difficulties I faced doing this lab were really only encountered while I was researching or when I was on the wrong box for a portion.
